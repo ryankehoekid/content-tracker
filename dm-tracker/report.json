@@ -1,41 +1,43 @@
 {
-  "week": "Aug 17 - Aug 23",
-  "date": "2026-08-24",
-  "headline": "First cash landed: EUR 5,000 and one client signed. The number to break next week is initials, held at a third of plan by eleven working days on one account.",
+  "week": "Nov 30 - Dec 6",
+  "date": "2026-12-07",
+  "headline": "Nothing was logged this week, or in the fourteen weeks before it. The number to break next week is one, a single EOD row.",
   "stats": [
     {
       "label": "Initials sent",
-      "value": "225",
-      "sub": "37 a day, 36% of the 105 plan",
+      "value": "0",
+      "sub": "no EOD row in 99 days",
       "red": true
     },
     {
       "label": "Follow ups",
-      "value": "2,381",
-      "sub": "dead flat, 10.6 per initial"
+      "value": "0",
+      "sub": "last logged 30 August",
+      "red": true
     },
     {
       "label": "Replies",
-      "value": "5",
-      "sub": "2.2%, under the 3% floor",
+      "value": "0",
+      "sub": "none logged since 26 August",
       "red": true
     },
     {
       "label": "Booked",
-      "value": "2",
-      "sub": "40% of replies, above the 35% floor"
+      "value": "0",
+      "sub": "three calls still unresolved"
     },
     {
       "label": "Cash collected",
-      "value": "EUR 5,000",
-      "sub": "first cash, 17% of the 30,000 goal",
+      "value": "EUR 0",
+      "sub": "EUR 5,000 all time, flat since 17 Aug",
       "red": true
     },
     {
       "label": "Log streak",
-      "value": "27d",
-      "sub": "every working day since day one"
+      "value": "0d",
+      "sub": "broken after 27 straight days",
+      "red": true
     }
   ],
-  "footline": "All time: reply rate <b>2.1%</b> on 1,489 sends &middot; booking rate <b>21.9%</b> of people &middot; comments at <b>95%</b> of initials"
+  "footline": "All time: reply rate <b>1.8%</b> on 1,981 sends &middot; booking rate <b>22.2%</b> of people &middot; comments at <b>95%</b> of initials"
 }
