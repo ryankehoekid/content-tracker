@@ -1,30 +1,57 @@
 {
-  "date": "2026-08-24",
-  "week": "Aug 17 - Aug 23",
-  "headline": "First cash week: EUR 5,000 collected and three calls sat. Account 2 has still sent nothing in eleven working days, and that is the whole constraint.",
+  "date": "2026-12-07",
+  "week": "Aug 31 - Dec 6",
+  "headline": "The tracker stopped on 30 August. Ninety nine days with no EOD row, no reply logged and no cash recorded, so every number on this page is three months old.",
   "sections": [
     {
       "title": "Binding constraint",
-      "text": "Volume, and specifically account 2. Every EOD note since Aug 12 reads main account only, eleven straight working days, while the playbook records two accounts live from Aug 12 with a combined target of 105. Initials ran 37.5 a day against that plan, 36 percent of it. Nothing downstream is broken: booking ran 40 percent of this week's replies against a 35 percent floor, and the first cash landed. The machine converts. It is being fed a third of what it needs."
+      "text": "Data, the first link in the causal order. Nothing downstream can be diagnosed until the log restarts. The last logged day is Aug 30. Eighty five working days have passed with no entry. The Replies tab has had no new row since Aug 26, which is 103 days. The Payments tab is still empty and has never carried a row. Cash reads EUR 5,000 and has not moved since Aug 17."
     },
     {
-      "title": "Week over week",
-      "text": "Initials 318 to 225, down 29 percent. Follow ups 2,382 to 2,381, dead flat. Comments 303 to 207, down 32 percent. Replies 8 to 5, down 38 percent, reply rate 2.5 to 2.2 percent. Booked 5 to 2. Calls sat 2 to 4, shown 1 to 3. Closed 0 to 1. Cash EUR 0 to EUR 5,000, the first of the account. Follow ups per initial rose from 7.5 to 10.6."
+      "title": "Last real week",
+      "text": "There is no week to compare, so this is the last two complete weeks in the data. Aug 17 to 23 against Aug 24 to 30: initials 256 to 497, up 94 percent. Follow ups 2,788 to 3,027, up 9 percent. Comments 236 to 473, up 100 percent. That was the strongest volume week recorded and the first full week on two accounts. All time: 1,981 initials, 13,010 follow ups, 36 replies at 1.8 percent, 8 booked at 22.2 percent, 6 shown at 75 percent, 3 closed at 50 percent."
     },
     {
       "title": "Queue and pipeline",
-      "text": "Seventeen replies sit untagged, three from Saturday night: Alexander Cano, Jack trades and Leppan, unworked for roughly thirty six hours against absolute speed to lead doctrine. Four call outcomes are unrecorded: Robert Gutierrez showed Wednesday, luca bayati showed Thursday, Evan Makris has no Showed mark on a Thursday call, and Joshua Haber has been Booked since Aug 10 with nothing after it. Talking rows are not counted stale, per doctrine."
+      "text": "Three outcomes were logged after the last brief. Robert Gutierrez and Matt Webb both closed as Dead, bad fit. luca bayati is marked Showed and Closed, which lifts clients closed to three, but his row carries no deal value, no cash collected and no date closed, so that close is unpriced. Still open with a past call date and nothing after it: Richie on Aug 28, Evan Makris on Aug 20, Joshua Haber on Aug 10. Seventeen replies remain untagged."
     },
     {
       "title": "Pace vs EUR 30,000",
-      "text": "EUR 5,000 collected, 17 percent of goal, seven working days left. Nothing sent from here can close this month: replies lag initials by about four days, then booking, then the call. August's cash is already determined by those four unrecorded outcomes. At the measured 33 percent close on three decided shows, expect one close. Honest projection EUR 10,000 to 15,000, midpoint EUR 12,500. Third week running at that band."
+      "text": "EUR 5,000 banked, all of it from Ryan rosengren on Aug 17. August finished at roughly 17 percent of goal. September, October and November hold no data at all, so there is nothing to project from and no honest December forecast can be given. The first number that matters is not cash, it is one logged day."
     },
     {
       "title": "Notes and process",
-      "text": "No block language in any note since Aug 10, so the main account is healthy and the constraint is account count, not account health. Follow ups fell to 233 today, the lowest since July 28, as the starved initials cohorts reach the end of the ladder. The lead scheduler remains parked and on standby by design and is not counted against the week."
+      "text": "Sixteen scheduled runs fired into an idle session between Aug 31 and Sep 2 and were not replayed, since analysing a 97 day old sweep has no value. The playbook is unchanged at v10 since Aug 20. Two hygiene faults carried over unfixed and both double count in the Metrics tab: a duplicate Aug 24 row and a second Aug 21 row appended out of order at the bottom of the log."
     }
   ],
   "archive": [
+    {
+      "date": "2026-08-24",
+      "week": "Aug 17 - Aug 23",
+      "headline": "First cash week: EUR 5,000 collected and three calls sat. Account 2 has still sent nothing in eleven working days, and that is the whole constraint.",
+      "sections": [
+        {
+          "title": "Binding constraint",
+          "text": "Volume, and specifically account 2. Every EOD note since Aug 12 reads main account only, eleven straight working days, while the playbook records two accounts live from Aug 12 with a combined target of 105. Initials ran 37.5 a day against that plan, 36 percent of it. Nothing downstream is broken: booking ran 40 percent of this week's replies against a 35 percent floor, and the first cash landed. The machine converts. It is being fed a third of what it needs."
+        },
+        {
+          "title": "Week over week",
+          "text": "Initials 318 to 225, down 29 percent. Follow ups 2,382 to 2,381, dead flat. Comments 303 to 207, down 32 percent. Replies 8 to 5, down 38 percent, reply rate 2.5 to 2.2 percent. Booked 5 to 2. Calls sat 2 to 4, shown 1 to 3. Closed 0 to 1. Cash EUR 0 to EUR 5,000, the first of the account. Follow ups per initial rose from 7.5 to 10.6."
+        },
+        {
+          "title": "Queue and pipeline",
+          "text": "Seventeen replies sit untagged, three from Saturday night: Alexander Cano, Jack trades and Leppan, unworked for roughly thirty six hours against absolute speed to lead doctrine. Four call outcomes are unrecorded: Robert Gutierrez showed Wednesday, luca bayati showed Thursday, Evan Makris has no Showed mark on a Thursday call, and Joshua Haber has been Booked since Aug 10 with nothing after it. Talking rows are not counted stale, per doctrine."
+        },
+        {
+          "title": "Pace vs EUR 30,000",
+          "text": "EUR 5,000 collected, 17 percent of goal, seven working days left. Nothing sent from here can close this month: replies lag initials by about four days, then booking, then the call. August's cash is already determined by those four unrecorded outcomes. At the measured 33 percent close on three decided shows, expect one close. Honest projection EUR 10,000 to 15,000, midpoint EUR 12,500. Third week running at that band."
+        },
+        {
+          "title": "Notes and process",
+          "text": "No block language in any note since Aug 10, so the main account is healthy and the constraint is account count, not account health. Follow ups fell to 233 today, the lowest since July 28, as the starved initials cohorts reach the end of the ladder. The lead scheduler remains parked and on standby by design and is not counted against the week."
+        }
+      ]
+    },
     {
       "date": "2026-08-17",
       "week": "Aug 10 - Aug 16",
