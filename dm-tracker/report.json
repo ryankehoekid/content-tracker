@@ -1,12 +1,12 @@
 {
-  "week": "Nov 30 - Dec 6",
-  "date": "2026-12-07",
-  "headline": "Nothing was logged this week, or in the fourteen weeks before it. The number to break next week is one, a single EOD row.",
+  "week": "Dec 7 - Dec 13",
+  "date": "2026-12-14",
+  "headline": "Second week of zeros, and the sheet has not changed a single cell since last Monday. The number to break is still one, a single EOD row.",
   "stats": [
     {
       "label": "Initials sent",
       "value": "0",
-      "sub": "no EOD row in 99 days",
+      "sub": "no EOD row in 106 days",
       "red": true
     },
     {
@@ -18,13 +18,13 @@
     {
       "label": "Replies",
       "value": "0",
-      "sub": "none logged since 26 August",
+      "sub": "none logged in 110 days",
       "red": true
     },
     {
       "label": "Booked",
       "value": "0",
-      "sub": "three calls still unresolved"
+      "sub": "one close still unpriced and unpaid"
     },
     {
       "label": "Cash collected",
@@ -35,7 +35,7 @@
     {
       "label": "Log streak",
       "value": "0d",
-      "sub": "broken after 27 straight days",
+      "sub": "second week at zero",
       "red": true
     }
   ],
