@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-07",
-  "headline": "Bottleneck is data, not sales. The log has been dark 99 days, so no lever below can be verified until one EOD row exists.",
+  "date": "2026-12-14",
+  "headline": "Nothing moved in a week. Bottleneck is still data, the levers below are last week's carried forward, and none can be re-ranked until a day is logged.",
   "sections": [
     {
       "title": "Bottleneck",
-      "text": "DATA, the first link in the causal order, so no verdict on volume, ladder, messaging, booking, show or close is permitted this week. MEASURED: last EOD row Aug 30, last reply Aug 26, Payments tab empty since inception, cash static at EUR 5,000 since Aug 17. Eighty five working days carry no entry."
+      "text": "DATA, unchanged. MEASURED: last EOD row 30 August (106 days), last reply 26 August (110 days), Payments tab empty since inception, cash flat at EUR 5,000 since 17 August. No verdict on volume, ladder, messaging, booking, show or close is permitted, for the second week running."
     },
     {
       "title": "Levers in euros",
-      "text": "1. Restart the EOD log. Cannot be priced on its own and prices everything else. Basis MEASURED: the only per unit figure available is EUR 2.52 of collected cash per initial across 1,981 sends, and that figure is depressed because sends kept growing while cash stayed flat. 2. Price luca bayati's close. The sheet counts him as a client but records no deal value and no payment, so between EUR 0 and a full contract is unaccounted. Basis MEASURED gap. 3. Resolve Richie, Evan and Joshua Haber. At the measured 50 percent close on shows that set should contain one client, worth about EUR 5,000 on the rosengren precedent. Basis MEASURED but thin, six shows total. 4. Resume volume at the Aug 26 to 30 run rate of 78 initials a day. At EUR 2.52 per initial over 26 days that is roughly EUR 5,100 a month. Basis MEASURED, and understated for the reason above."
+      "text": "These are last week's figures carried forward without change, because no new measurement exists to move them. 1. Restart the EOD log. Unpriceable alone, prices everything else. 2. Price luca bayati's close, between EUR 0 and a full contract unaccounted. Basis MEASURED gap. 3. Resolve Richie, Evan and Joshua Haber, roughly EUR 5,000 on the rosengren precedent at the measured 50 percent close. Basis MEASURED but thin at six shows. 4. Resume the 26 to 30 August run rate of 78 initials a day, roughly EUR 5,100 a month at EUR 2.52 per initial. Basis MEASURED. Re-ranking them this week would be invention, not analysis."
     },
     {
       "title": "Strategic moves",
-      "text": "Second setter: BLOCKED. Reply 1.8 percent against a 3 percent gate, booking 22.2 percent against 35. More volume: the two account setup was working and hit 78 a day before it stopped, so restarting it beats adding anything new. Account 3 ETA remains an OPEN QUESTION. Reactivation: the gate is a four week old full ladder pool above 300 and the entire August pool is now fourteen weeks old, so the gate is met several times over. That is the one campaign the dormancy actually creates, and it is the cheapest pipeline available. New niche test: not assessable, the Replies tab carries no niche column."
+      "text": "Unchanged and still gated. Second setter BLOCKED on reply 1.8 percent against a 3 percent gate and booking 22.2 percent against 35. More volume: restarting the two account setup that reached 78 a day beats adding anything new. Account 3 ETA remains an OPEN QUESTION. Reactivation: the four week pool gate is now met roughly four times over, since the entire August pool is fifteen weeks old, and it remains the cheapest pipeline available and the only asset the dormancy has created."
     },
     {
       "title": "What you would miss",
-      "text": "Close rate reads 50 percent and looks like the best number on the board. It is 3 of 6 shows and one of those closes carries no money, so treat it as two priced closes. Reply rate fell from 2.1 to 1.8 percent without a single new reply: sends were logged through Aug 30 while replies stopped on Aug 26, so the rate moved by denominator alone. And the Aug 24 to 30 week was the strongest volume week on record yet shows zero replies, which is not evidence of failure. On the measured four day lag those replies would have landed in the first week of September, which was never logged."
+      "text": "The sheet being identical is itself the finding. A tracker that is merely behind gets caught up in bursts; one that has not changed a single cell across two reads a week apart is not behind, it is switched off. Second, the dashboard now reports dormancy competently every Monday, which can read as the system working. It is not working. It is describing an absence accurately."
     },
     {
       "title": "Do not touch",
-      "text": "The message copy, since the execution gate cannot even be assessed without delivery data. Speed to lead. The pricing doctrine and the EUR 10k anchor. The 7.5 percent commission. The parked lead scheduler. None of these have new evidence against them."
+      "text": "Message copy, since the execution gate still cannot be assessed without delivery data. Speed to lead. The pricing doctrine and the EUR 10k anchor. The 7.5 percent commission. Nothing has acquired evidence against it in fifteen weeks, because nothing has been measured."
     },
     {
       "title": "Training questions",
-      "text": "1. What happened after Aug 30: did the outreach stop, did only the logging stop, or both? The answer decides whether this is a data problem or a business pause, and nothing else can be ranked until it is settled. 2. luca bayati is marked Closed with no deal value, no cash collected and no date closed. What did he actually sign, and did any money land?"
+      "text": "1. Last week's question is still open and nothing can be ranked until it closes: after 30 August, did the outreach stop, did only the logging stop, or both? 2. Should these two Monday tasks be paused until the tracker restarts? They now write a near identical dormancy report to a public dashboard every week, and in roughly four weeks the memo archive starts evicting the August entries that hold the only real data."
     }
   ]
 }
