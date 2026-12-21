@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-14",
-  "headline": "Nothing moved in a week. Bottleneck is still data, the levers below are last week's carried forward, and none can be re-ranked until a day is logged.",
+  "date": "2026-12-21",
+  "headline": "Nothing downstream of data can be judged. The one lever with a number on it is unpriced closes already sitting in the sheet.",
   "sections": [
     {
       "title": "Bottleneck",
-      "text": "DATA, unchanged. MEASURED: last EOD row 30 August (106 days), last reply 26 August (110 days), Payments tab empty since inception, cash flat at EUR 5,000 since 17 August. No verdict on volume, ladder, messaging, booking, show or close is permitted, for the second week running."
+      "text": "DATA, unchanged for three weeks. The playbook's causal order puts data first, and every rate below it is undefined on a zero denominator. Any verdict on volume, messaging, account health or pricing this week would be fabricated. MEASURED: 113 days with no EOD row, 117 with no reply."
     },
     {
       "title": "Levers in euros",
-      "text": "These are last week's figures carried forward without change, because no new measurement exists to move them. 1. Restart the EOD log. Unpriceable alone, prices everything else. 2. Price luca bayati's close, between EUR 0 and a full contract unaccounted. Basis MEASURED gap. 3. Resolve Richie, Evan and Joshua Haber, roughly EUR 5,000 on the rosengren precedent at the measured 50 percent close. Basis MEASURED but thin at six shows. 4. Resume the 26 to 30 August run rate of 78 initials a day, roughly EUR 5,100 a month at EUR 2.52 per initial. Basis MEASURED. Re-ranking them this week would be invention, not analysis."
+      "text": "One, price the two unpriced closes. MCP daniel and luca bayati are both marked Closed Y with blank deal value and blank cash. If each were a standard deal they would be worth EUR 10,000 of contract value, of which roughly EUR 5,000 would be upfront cash. HYPOTHESIS, not measured: they may have closed at zero, been mis-tagged, or never paid. This is the only lever that needs no new outreach. Two, resolve the three stale booked calls. ASSUMED at the measured 75 percent show and 50 percent close, three calls is about one close, EUR 5,000 upfront. Three, restart logging. At the final August run rate of roughly 78 initials a day and the measured 660 initials per close, that is about 3.5 closes a month, but the only priced close is a sample of one, so the euro figure behind it is HYPOTHESIS."
     },
     {
       "title": "Strategic moves",
-      "text": "Unchanged and still gated. Second setter BLOCKED on reply 1.8 percent against a 3 percent gate and booking 22.2 percent against 35. More volume: restarting the two account setup that reached 78 a day beats adding anything new. Account 3 ETA remains an OPEN QUESTION. Reactivation: the four week pool gate is now met roughly four times over, since the entire August pool is fifteen weeks old, and it remains the cheapest pipeline available and the only asset the dormancy has created."
+      "text": "None are available. The scaling gates in v10 are all expressed as ratios on live volume, and volume is zero, so the three-warmed-accounts-at-35 target cannot be approached or tested. Adding accounts now would be scaling a process that is not running."
     },
     {
       "title": "What you would miss",
-      "text": "The sheet being identical is itself the finding. A tracker that is merely behind gets caught up in bursts; one that has not changed a single cell across two reads a week apart is not behind, it is switched off. Second, the dashboard now reports dormancy competently every Monday, which can read as the system working. It is not working. It is describing an absence accurately."
+      "text": "That the reply queue has quietly expired. In August the live argument was speed to lead measured in hours. Those same 22 untagged rows are now four to five months old, which moves them out of follow-up and into a cold re-open, a different message and a different expectation. The second thing is that two of three closes have no money attached, which is inflating the close rate to 50 percent and deflating average deal size to EUR 1,667. Both numbers on the dashboard are currently wrong in opposite directions."
     },
     {
       "title": "Do not touch",
-      "text": "Message copy, since the execution gate still cannot be assessed without delivery data. Speed to lead. The pricing doctrine and the EUR 10k anchor. The 7.5 percent commission. Nothing has acquired evidence against it in fifteen weeks, because nothing has been measured."
+      "text": "Do not rebuild or restructure the tracker, do not clean the duplicate and mis-dated rows, and do not add accounts. The sheet is the only record of what happened in August and editing it now trades evidence for tidiness. Fix the rows when logging restarts, not before."
     },
     {
       "title": "Training questions",
-      "text": "1. Last week's question is still open and nothing can be ranked until it closes: after 30 August, did the outreach stop, did only the logging stop, or both? 2. Should these two Monday tasks be paused until the tracker restarts? They now write a near identical dormancy report to a public dashboard every week, and in roughly four weeks the memo archive starts evicting the August entries that hold the only real data."
+      "text": "One, were MCP daniel and luca bayati actually closed, and for how much? They are the only euros reachable without sending a single new DM. Two, the playbook has no rule for a stopped operation. What should these Monday reports do when the sheet has not moved: keep running, pause until a row appears, or switch to a single line that only fires when something changes?"
     }
   ]
 }
