@@ -1,30 +1,57 @@
 {
-  "date": "2026-12-14",
-  "week": "Dec 7 - Dec 13",
-  "headline": "Second dead week. The sheet reads byte for byte the same as last Monday, so the tracker has now been dark 106 days.",
+  "date": "2026-12-21",
+  "week": "Dec 14 - Dec 20",
+  "headline": "Third dead week. The sheet is byte for byte identical to the last two reads. The only thing changing is that the August record is now three weeks from being overwritten.",
   "sections": [
     {
       "title": "Binding constraint",
-      "text": "Unchanged, and still data. Last EOD row 30 August, 106 days ago. Last reply 26 August, 110 days ago. The Payments tab has still never carried a row and cash still reads EUR 5,000, flat since 17 August. Nothing in the sheet moved between last Monday's read and this one, not a cell."
+      "text": "Still DATA, the first link in the causal order, so no downstream verdict is available and I am not going to invent one. Last EOD row 2026-08-30, 113 days ago. Last logged reply 2026-08-26, 117 days ago. Cash flat at EUR 5,000 since 2026-08-17, 126 days ago. Payments tab never used. Operator Playbook v10 unchanged since 2026-08-20."
     },
     {
       "title": "Week over week",
-      "text": "Zero against zero on every line: initials, follow ups, comments, replies, booked, shown, closed and cash. All time figures are therefore also unchanged: 1,981 initials, 13,010 follow ups, 36 replies at 1.8 percent, 8 booked at 22.2 percent, 6 shown at 75 percent, 3 closed at 50 percent, EUR 5,000 banked."
+      "text": "Initials 0 vs 0. Follow ups 0 vs 0. Comments 0 vs 0. Replies 0 vs 0. Booked 0, shown 0, closed 0, cash EUR 0, all against the same zeros last week. No rate can be computed on a zero denominator, so reply, booking, show and close rates are undefined for the week rather than bad."
     },
     {
       "title": "Queue and pipeline",
-      "text": "Also unchanged. Richie on 28 August, Evan Makris on 20 August and Joshua Haber on 10 August still carry a past call date with nothing recorded after it. luca bayati is still marked Closed with no deal value, no cash collected and no date closed, so the third client remains unpriced. Seventeen replies remain untagged."
+      "text": "22 of 36 reply rows still carry no status at all, now between 117 and 148 days old. As a workable queue they are gone. Three booked calls were never resolved either way: Joshua Haber (call 2026-08-10), Evan Makris (2026-08-20), Richie (2026-08-28). Two of the three recorded closes carry no money: MCP daniel and luca bayati are both marked Closed Y with no deal value, no cash collected and no date closed. Only Ryan rosengren has a price on it."
     },
     {
       "title": "Pace vs EUR 30,000",
-      "text": "December holds no data, as November and October did not. There is nothing to project from and no honest forecast to give. The monthly goal has not been measurable since August, and will not be until one day is logged."
+      "text": "December will finish at EUR 0 collected. That is not a projection, it is arithmetic with ten days left and no pipeline activity. All time cash remains EUR 5,000 against a EUR 30,000 monthly goal. Worth flagging that the Metrics tab reports average deal size as EUR 1,667, which divides EUR 5,000 by three closes when only one close has a price on it. The honest priced average is EUR 5,000 on a sample of one."
     },
     {
       "title": "Notes and process",
-      "text": "One real change this week, and it is in the machinery rather than the funnel. The Watchman sweep and the daily Palantir brief no longer exist as scheduled tasks; only this weekly memo and the Monday report card remain, and both still fire. The push notification sent on 7 December did not produce a logged day. The Operator Playbook is unchanged at v10 since 20 August. Note for the record: this memo archives an identical reading, and in about four weeks that archive will begin evicting the August memos that hold the only real data."
+      "text": "No new EOD notes, so the single main account block model cannot be tested this week. Two structural defects from August are still in the sheet and still double counting into Metrics: a row mis-dated 2026-08-21 appended after 2026-08-30, and a duplicated 2026-08-24. One row is dated 2025-08-14. The memo archive now holds 6 of its 8 slots. In three more dormant weeks it starts evicting the August entries, which are the only ones in this file holding real numbers."
     }
   ],
   "archive": [
+    {
+      "date": "2026-12-14",
+      "week": "Dec 7 - Dec 13",
+      "headline": "Second dead week. The sheet reads byte for byte the same as last Monday, so the tracker has now been dark 106 days.",
+      "sections": [
+        {
+          "title": "Binding constraint",
+          "text": "Unchanged, and still data. Last EOD row 30 August, 106 days ago. Last reply 26 August, 110 days ago. The Payments tab has still never carried a row and cash still reads EUR 5,000, flat since 17 August. Nothing in the sheet moved between last Monday's read and this one, not a cell."
+        },
+        {
+          "title": "Week over week",
+          "text": "Zero against zero on every line: initials, follow ups, comments, replies, booked, shown, closed and cash. All time figures are therefore also unchanged: 1,981 initials, 13,010 follow ups, 36 replies at 1.8 percent, 8 booked at 22.2 percent, 6 shown at 75 percent, 3 closed at 50 percent, EUR 5,000 banked."
+        },
+        {
+          "title": "Queue and pipeline",
+          "text": "Also unchanged. Richie on 28 August, Evan Makris on 20 August and Joshua Haber on 10 August still carry a past call date with nothing recorded after it. luca bayati is still marked Closed with no deal value, no cash collected and no date closed, so the third client remains unpriced. Seventeen replies remain untagged."
+        },
+        {
+          "title": "Pace vs EUR 30,000",
+          "text": "December holds no data, as November and October did not. There is nothing to project from and no honest forecast to give. The monthly goal has not been measurable since August, and will not be until one day is logged."
+        },
+        {
+          "title": "Notes and process",
+          "text": "One real change this week, and it is in the machinery rather than the funnel. The Watchman sweep and the daily Palantir brief no longer exist as scheduled tasks; only this weekly memo and the Monday report card remain, and both still fire. The push notification sent on 7 December did not produce a logged day. The Operator Playbook is unchanged at v10 since 20 August. Note for the record: this memo archives an identical reading, and in about four weeks that archive will begin evicting the August memos that hold the only real data."
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "week": "Aug 31 - Dec 6",
