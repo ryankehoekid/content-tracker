@@ -1,12 +1,12 @@
 {
-  "week": "Dec 7 - Dec 13",
-  "date": "2026-12-14",
-  "headline": "Second week of zeros, and the sheet has not changed a single cell since last Monday. The number to break is still one, a single EOD row.",
+  "week": "Dec 14 - Dec 20",
+  "date": "2026-12-21",
+  "headline": "Third week of zeros. The number to break is still one, a single EOD row, and two of the three recorded closes still have no price on them.",
   "stats": [
     {
       "label": "Initials sent",
       "value": "0",
-      "sub": "no EOD row in 106 days",
+      "sub": "no EOD row in 113 days",
       "red": true
     },
     {
@@ -18,24 +18,24 @@
     {
       "label": "Replies",
       "value": "0",
-      "sub": "none logged in 110 days",
+      "sub": "none logged in 117 days",
       "red": true
     },
     {
       "label": "Booked",
       "value": "0",
-      "sub": "one close still unpriced and unpaid"
+      "sub": "two closes carry no deal value"
     },
     {
       "label": "Cash collected",
       "value": "EUR 0",
-      "sub": "EUR 5,000 all time, flat since 17 Aug",
+      "sub": "EUR 5,000 all time, flat 126 days",
       "red": true
     },
     {
       "label": "Log streak",
       "value": "0d",
-      "sub": "second week at zero",
+      "sub": "third week at zero",
       "red": true
     }
   ],
