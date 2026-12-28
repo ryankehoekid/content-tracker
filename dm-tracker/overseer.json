@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-21",
-  "headline": "Nothing downstream of data can be judged. The one lever with a number on it is unpriced closes already sitting in the sheet.",
+  "date": "2026-12-28",
+  "headline": "The follow up ladder was never actually scheduled. That is a mechanism for the August finding that follow ups did nothing, and it is checkable.",
   "sections": [
     {
       "title": "Bottleneck",
-      "text": "DATA, unchanged for three weeks. The playbook's causal order puts data first, and every rate below it is undefined on a zero denominator. Any verdict on volume, messaging, account health or pricing this week would be fabricated. MEASURED: 113 days with no EOD row, 117 with no reply."
+      "text": "DATA, for the fourth week. MEASURED: 120 days with no EOD row, 124 with no reply, 133 with no cash movement. Everything below data in the causal order is undefined this week."
     },
     {
       "title": "Levers in euros",
-      "text": "One, price the two unpriced closes. MCP daniel and luca bayati are both marked Closed Y with blank deal value and blank cash. If each were a standard deal they would be worth EUR 10,000 of contract value, of which roughly EUR 5,000 would be upfront cash. HYPOTHESIS, not measured: they may have closed at zero, been mis-tagged, or never paid. This is the only lever that needs no new outreach. Two, resolve the three stale booked calls. ASSUMED at the measured 75 percent show and 50 percent close, three calls is about one close, EUR 5,000 upfront. Three, restart logging. At the final August run rate of roughly 78 initials a day and the measured 660 initials per close, that is about 3.5 closes a month, but the only priced close is a sample of one, so the euro figure behind it is HYPOTHESIS."
+      "text": "One, price the two unpriced closes. MCP daniel and luca bayati are marked Closed Y with blank deal value and blank cash. At standard pricing that is EUR 10,000 of contract value and roughly EUR 5,000 upfront, reachable without sending a DM. HYPOTHESIS, since they may have closed at zero or been mis-tagged. Two, resolve the three stale booked calls. ASSUMED at the measured 75 percent show and 50 percent close, about one close, EUR 5,000 upfront. Three, restart logging. At the final August rate of roughly 78 initials a day and 660 initials per close, about 3.5 closes a month, but the only priced close is a sample of one, so the euro figure is HYPOTHESIS."
     },
     {
       "title": "Strategic moves",
-      "text": "None are available. The scaling gates in v10 are all expressed as ratios on live volume, and volume is zero, so the three-warmed-accounts-at-35 target cannot be approached or tested. Adding accounts now would be scaling a process that is not running."
+      "text": "None, and the scaling gates are not the reason. They are ratios on live volume and volume is zero. The one move available is diagnostic rather than strategic: check whether the follow up ladder was ever run from the scheduler. MEASURED, the Lead Tracker holds about 75 rows with zero handles and nine rows flagged DUE since July and August. MEASURED from August, follow ups correlated with replies at +0.08 while initials at four days lag correlated at +0.70. HYPOTHESIS that connects them: 13,010 follow ups were tracked from memory rather than from the sheet built to time them, so the ladder was not actually being run in the designed order. If that is right, the fix is operational, not a volume problem, and it is cheap to test the moment sending restarts."
     },
     {
       "title": "What you would miss",
-      "text": "That the reply queue has quietly expired. In August the live argument was speed to lead measured in hours. Those same 22 untagged rows are now four to five months old, which moves them out of follow-up and into a cold re-open, a different message and a different expectation. The second thing is that two of three closes have no money attached, which is inflating the close rate to 50 percent and deflating average deal size to EUR 1,667. Both numbers on the dashboard are currently wrong in opposite directions."
+      "text": "That the published booking rate is probably measuring the wrong thing. Metrics reports 22.2 percent, which is 8 booked over all 36 reply rows. But 22 of those 36 rows carry no status at all, meaning nobody recorded working them. Against the 14 rows that were worked, booking is 8 of 14, 57 percent. Your floor is 35 percent. So the same stage reads as a clear failure on one denominator and a clear pass on the other. MEASURED on both counts; which is the honest denominator depends on whether those 22 were worked and not logged, or never worked. Same shape as last week's finding on close rate and average deal size: the dashboard numbers are being dragged by unworked and unpriced rows, not by performance."
     },
     {
       "title": "Do not touch",
-      "text": "Do not rebuild or restructure the tracker, do not clean the duplicate and mis-dated rows, and do not add accounts. The sheet is the only record of what happened in August and editing it now trades evidence for tidiness. Fix the rows when logging restarts, not before."
+      "text": "Do not clean the sales sheet, do not delete the empty scheduler rows, and do not add accounts. The sheets are the only record of August and tidying them now trades evidence for neatness. Also do not act on the 57 percent booking figure as though it were the true rate. It is one of two defensible readings and the gap between them is the finding, not the number."
     },
     {
       "title": "Training questions",
-      "text": "One, were MCP daniel and luca bayati actually closed, and for how much? They are the only euros reachable without sending a single new DM. Two, the playbook has no rule for a stopped operation. What should these Monday reports do when the sheet has not moved: keep running, pause until a row appears, or switch to a single line that only fires when something changes?"
+      "text": "One, when Rhys was sending the 13,010 follow ups, was he working from the Lead Tracker rows or from his own memory and the DM inbox? That single answer decides whether follow ups failed or were never properly run. Two, those 22 untagged reply rows: were they worked and not logged, or never worked at all? That decides whether your booking rate is 22 percent or 57 percent."
     }
   ]
 }
