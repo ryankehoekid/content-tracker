@@ -1,43 +1,43 @@
 {
-  "week": "Dec 14 - Dec 20",
-  "date": "2026-12-21",
-  "headline": "Third week of zeros. The number to break is still one, a single EOD row, and two of the three recorded closes still have no price on them.",
+  "week": "Dec 21 - Dec 27",
+  "date": "2026-12-28",
+  "headline": "Fourth week of zeros. The number to break is still one EOD row, and the lead scheduler that should feed it holds about 75 rows without a single handle in them.",
   "stats": [
     {
       "label": "Initials sent",
       "value": "0",
-      "sub": "no EOD row in 113 days",
+      "sub": "no EOD row in 120 days",
       "red": true
     },
     {
       "label": "Follow ups",
       "value": "0",
-      "sub": "last logged 30 August",
+      "sub": "9 scheduler rows due since July",
       "red": true
     },
     {
       "label": "Replies",
       "value": "0",
-      "sub": "none logged in 117 days",
+      "sub": "none logged in 124 days",
       "red": true
     },
     {
       "label": "Booked",
       "value": "0",
-      "sub": "two closes carry no deal value"
+      "sub": "8 of 14 worked replies, all time"
     },
     {
       "label": "Cash collected",
       "value": "EUR 0",
-      "sub": "EUR 5,000 all time, flat 126 days",
+      "sub": "EUR 5,000 all time, flat 133 days",
       "red": true
     },
     {
       "label": "Log streak",
       "value": "0d",
-      "sub": "third week at zero",
+      "sub": "fourth week at zero",
       "red": true
     }
   ],
-  "footline": "All time: reply rate <b>1.8%</b> on 1,981 sends &middot; booking rate <b>22.2%</b> of people &middot; comments at <b>95%</b> of initials"
+  "footline": "All time: reply rate <b>1.8%</b> on 1,981 sends &middot; booked <b>8 of 14</b> worked replies &middot; <b>22</b> replies never worked"
 }
