@@ -1,30 +1,57 @@
 {
-  "date": "2026-12-21",
-  "week": "Dec 14 - Dec 20",
-  "headline": "Third dead week. The sheet is byte for byte identical to the last two reads. The only thing changing is that the August record is now three weeks from being overwritten.",
+  "date": "2026-12-28",
+  "week": "Dec 21 - Dec 27",
+  "headline": "Fourth dead week on the sales sheet. I read the lead scheduler properly this time and it was never populated: around 75 rows, not one handle in any of them.",
   "sections": [
     {
       "title": "Binding constraint",
-      "text": "Still DATA, the first link in the causal order, so no downstream verdict is available and I am not going to invent one. Last EOD row 2026-08-30, 113 days ago. Last logged reply 2026-08-26, 117 days ago. Cash flat at EUR 5,000 since 2026-08-17, 126 days ago. Payments tab never used. Operator Playbook v10 unchanged since 2026-08-20."
+      "text": "Still DATA. Last EOD row 2026-08-30, 120 days ago. Last logged reply 2026-08-26, 124 days. Cash flat at EUR 5,000 since 2026-08-17, 133 days. Payments tab still empty. Playbook v10 unchanged since 2026-08-20. No downstream verdict is available and I am not inventing one."
     },
     {
       "title": "Week over week",
-      "text": "Initials 0 vs 0. Follow ups 0 vs 0. Comments 0 vs 0. Replies 0 vs 0. Booked 0, shown 0, closed 0, cash EUR 0, all against the same zeros last week. No rate can be computed on a zero denominator, so reply, booking, show and close rates are undefined for the week rather than bad."
+      "text": "Initials 0 vs 0, follow ups 0 vs 0, comments 0 vs 0, replies 0 vs 0, booked 0, shown 0, closed 0, cash EUR 0. Every rate is undefined on a zero denominator rather than bad."
+    },
+    {
+      "title": "Lead scheduler",
+      "text": "New this week, and the most useful thing I have found since the logging stopped. The Lead Tracker is the sheet that is supposed to drive the daily work, with the rule work every red row to zero. It holds roughly 75 rows and every single Handle cell is blank. No names, no niches. Nine rows are flagged DUE: eight stuck at Touch 1 to Touch 2 since 2026-07-31, 150 days overdue, and one at Touch 5 to Touch 6 since 2026-08-21, 129 days. A row with no handle cannot be worked, so those nine are not a queue, they are placeholders."
     },
     {
       "title": "Queue and pipeline",
-      "text": "22 of 36 reply rows still carry no status at all, now between 117 and 148 days old. As a workable queue they are gone. Three booked calls were never resolved either way: Joshua Haber (call 2026-08-10), Evan Makris (2026-08-20), Richie (2026-08-28). Two of the three recorded closes carry no money: MCP daniel and luca bayati are both marked Closed Y with no deal value, no cash collected and no date closed. Only Ryan rosengren has a price on it."
+      "text": "On the sales sheet, 22 of 36 reply rows still carry no status, now 124 to 155 days old. Three booked calls never resolved: Joshua Haber (call 2026-08-10), Evan Makris (2026-08-20), Richie (2026-08-28). Two of the three recorded closes, MCP daniel and luca bayati, still carry no deal value and no cash."
     },
     {
       "title": "Pace vs EUR 30,000",
-      "text": "December will finish at EUR 0 collected. That is not a projection, it is arithmetic with ten days left and no pipeline activity. All time cash remains EUR 5,000 against a EUR 30,000 monthly goal. Worth flagging that the Metrics tab reports average deal size as EUR 1,667, which divides EUR 5,000 by three closes when only one close has a price on it. The honest priced average is EUR 5,000 on a sample of one."
-    },
-    {
-      "title": "Notes and process",
-      "text": "No new EOD notes, so the single main account block model cannot be tested this week. Two structural defects from August are still in the sheet and still double counting into Metrics: a row mis-dated 2026-08-21 appended after 2026-08-30, and a duplicated 2026-08-24. One row is dated 2025-08-14. The memo archive now holds 6 of its 8 slots. In three more dormant weeks it starts evicting the August entries, which are the only ones in this file holding real numbers."
+      "text": "December closes at EUR 0 collected, with three days left and no pipeline activity. All time cash remains EUR 5,000. Process note for the archive: the memo archive now holds 7 of 8 slots, so in two more dormant weeks it begins evicting the August entries, which are the only ones in this file holding real numbers."
     }
   ],
   "archive": [
+    {
+      "date": "2026-12-21",
+      "week": "Dec 14 - Dec 20",
+      "headline": "Third dead week. The sheet is byte for byte identical to the last two reads. The only thing changing is that the August record is now three weeks from being overwritten.",
+      "sections": [
+        {
+          "title": "Binding constraint",
+          "text": "Still DATA, the first link in the causal order, so no downstream verdict is available and I am not going to invent one. Last EOD row 2026-08-30, 113 days ago. Last logged reply 2026-08-26, 117 days ago. Cash flat at EUR 5,000 since 2026-08-17, 126 days ago. Payments tab never used. Operator Playbook v10 unchanged since 2026-08-20."
+        },
+        {
+          "title": "Week over week",
+          "text": "Initials 0 vs 0. Follow ups 0 vs 0. Comments 0 vs 0. Replies 0 vs 0. Booked 0, shown 0, closed 0, cash EUR 0, all against the same zeros last week. No rate can be computed on a zero denominator, so reply, booking, show and close rates are undefined for the week rather than bad."
+        },
+        {
+          "title": "Queue and pipeline",
+          "text": "22 of 36 reply rows still carry no status at all, now between 117 and 148 days old. As a workable queue they are gone. Three booked calls were never resolved either way: Joshua Haber (call 2026-08-10), Evan Makris (2026-08-20), Richie (2026-08-28). Two of the three recorded closes carry no money: MCP daniel and luca bayati are both marked Closed Y with no deal value, no cash collected and no date closed. Only Ryan rosengren has a price on it."
+        },
+        {
+          "title": "Pace vs EUR 30,000",
+          "text": "December will finish at EUR 0 collected. That is not a projection, it is arithmetic with ten days left and no pipeline activity. All time cash remains EUR 5,000 against a EUR 30,000 monthly goal. Worth flagging that the Metrics tab reports average deal size as EUR 1,667, which divides EUR 5,000 by three closes when only one close has a price on it. The honest priced average is EUR 5,000 on a sample of one."
+        },
+        {
+          "title": "Notes and process",
+          "text": "No new EOD notes, so the single main account block model cannot be tested this week. Two structural defects from August are still in the sheet and still double counting into Metrics: a row mis-dated 2026-08-21 appended after 2026-08-30, and a duplicated 2026-08-24. One row is dated 2025-08-14. The memo archive now holds 6 of its 8 slots. In three more dormant weeks it starts evicting the August entries, which are the only ones in this file holding real numbers."
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "week": "Dec 7 - Dec 13",
